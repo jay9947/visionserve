@@ -4,3 +4,7 @@ torchvision
 transformers
 Pillow
 pytest
+fastapi
+uvicorn
+python-multipart
+httpx
